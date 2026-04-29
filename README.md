@@ -3,4 +3,4 @@
 
 Click the link below to join:
 
-👉 https://discord.gg/your-invite-code
+👉 https://discord.gg/
